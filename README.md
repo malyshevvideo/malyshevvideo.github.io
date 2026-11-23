@@ -1,6 +1,6 @@
 # Портфолио Дмитрия Малышева
 
-React и Vite. Публичный адрес: https://malyshev-ai.github.io/ai-creator/
+React и Vite. Адрес GitHub Pages: https://malyshevvideo.github.io/
 
 ## Локальная работа
 
@@ -19,4 +19,4 @@ npm run preview
 
 ## GitHub Pages
 
-В Settings → Pages задан источник Deploy from a branch, ветка `main`, папка `/docs`. Скопируйте полный результат `dist` в `docs` и отправьте исходники и сборку одним коммитом. Относительные пути Vite работают в подкаталоге `/ai-creator/`. Файл Google Search Console и `.nojekyll` находятся в `public` и автоматически попадают в сборку.
+В Settings → Pages выберите Deploy from a branch, ветку `main` и папку `/docs`. Скопируйте полный результат `dist` в `docs` и отправьте исходники и сборку одним коммитом. Относительные пути Vite работают от корня сайта. Файл Google Search Console и `.nojekyll` находятся в `public` и автоматически попадают в сборку.
