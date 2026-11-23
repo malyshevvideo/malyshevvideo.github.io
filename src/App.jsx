@@ -73,7 +73,11 @@ export default function App() {
             </div>
             <details className="terms">
               <summary>Сроки и условия <Plus size={17} aria-hidden="true" /></summary>
-              <ul>{terms.map((term) => <li key={term}>{term}</li>)}</ul>
+              <ul>
+                {terms.map(({ title, description }) => (
+                  <li key={title}><strong>{title}</strong><br />{description}</li>
+                ))}
+              </ul>
             </details>
           </div>
         </section>

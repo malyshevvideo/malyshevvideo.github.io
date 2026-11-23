@@ -85,9 +85,9 @@ export function Services() {
             Условия
           </p>
           <div className="mt-4 grid gap-3 lg:grid-cols-2">
-            {terms.map((term) => (
-              <p key={term} className="text-sm leading-6 text-steel">
-                {term}
+            {terms.map(({ title, description }) => (
+              <p key={title} className="text-sm leading-6 text-steel">
+                <strong>{title}</strong><br />{description}
               </p>
             ))}
           </div>
