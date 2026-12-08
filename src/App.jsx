@@ -6,6 +6,11 @@ import { packages, profile, terms } from './data/site.js';
 const services = [
   ...packages,
   { title: 'Видеомонтаж', price: 'По запросу', description: 'Монтаж из ваших материалов, подбор музыки и оформление звука.' },
+  {
+    title: 'AI-фото и визуализации',
+    price: 'По запросу',
+    description: 'Фотореалистичные изображения: портреты, fashion-серии, кадры с товарами и визуализации интерьеров. Можно заказать отдельный кадр или серию в едином стиле для сайта, соцсетей или презентации.',
+  },
 ];
 
 const steps = [
@@ -30,7 +35,7 @@ export default function App() {
       </header>
       <main>
         <section className="hero" aria-labelledby="intro-title">
-          <img className="hero-image" src={mediaPath('hero-premium-wash.webp')} alt="" fetchPriority="high" />
+          <img className="hero-image" src={mediaPath('hero-restaurant.webp')} alt="" fetchPriority="high" />
           <div className="wrap hero-inner">
             <p className="eyebrow">AI-креатор / Режиссёр монтажа</p>
             <h1 id="intro-title">Дмитрий Малышев</h1>
